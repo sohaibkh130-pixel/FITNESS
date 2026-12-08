@@ -1,4 +1,4 @@
-/* FORJEN interactions: navigation, search, reveal effects and trainer modal */
+/* TORVEX interactions: navigation, search, reveal effects and trainer modal */
 const header = document.querySelector(".site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const navMenu = document.querySelector(".nav-menu");
